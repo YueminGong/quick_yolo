@@ -1,0 +1,53 @@
+# ===== Python / 虚拟环境 =====
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.so
+
+# ===== IDE / 系统 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ===== 模型权重（体积大，可从 ultralytics 自动下载） =====
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+!models/README.md
+
+# ===== 训练 / 推理输出 =====
+runs/
+wandb/
+ultralytics/
+
+# ===== 视频与抽帧（体积大，本地保留即可） =====
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+video_source/
+data/frames/
+head_camera_*/
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+*.bak
+*.cache
+.cache/
